@@ -1,0 +1,110 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+    color: #333;
+}
+
+/* หัวข้อด้านบน */
+h1 {
+    text-align: center;
+    color: #1f2937;
+    margin-bottom: 24px;
+}
+
+/* กรอบการ์ดสีขาวครอบฟอร์ม */
+form {
+    background-color: #ffffff;
+    padding: 32px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 480px;
+    box-sizing: border-box;
+}
+
+/* จัดระยะห่างในตาราง */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px 8px;
+    vertical-align: top;
+}
+
+/* ตกแต่งป้ายชื่อหัวข้อฝั่งซ้าย */
+td:first-child {
+    font-weight: 600;
+    width: 35%;
+    padding-top: 14px;
+}
+
+/* ตกแต่งช่องกรอกข้อมูล */
+input[type="text"],
+input[type="date"],
+input[type="number"],
+textarea,
+select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+input[type="number"]:focus,
+textarea:focus,
+select:focus {
+    border-color: #3b82f6;
+}
+
+/* จัดกลุ่มปุ่มให้อยู่ตรงกลางและมีระยะห่าง */
+.button-group {
+    text-align: center;
+    padding-top: 16px;
+}
+
+/* ตกแต่งปุ่ม Reset และ Submit */
+input[type="reset"],
+input[type="submit"] {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+input[type="reset"] {
+    background-color: #e5e7eb;
+    color: #374151;
+}
+
+input[type="reset"]:hover {
+    background-color: #d1d5db;
+}
+
+input[type="submit"] {
+    background-color: #2563eb;
+    color: #ffffff;
+    margin-left: 12px;
+}
+
+input[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
